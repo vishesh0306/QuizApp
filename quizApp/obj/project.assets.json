@@ -2937,11 +2937,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\C# .NET\\QuizApp\\quizApp\\quizApp.csproj",
+      "projectUniqueName": "D:\\CSharp_NET\\QuizApp\\quizApp\\quizApp.csproj",
       "projectName": "quizApp",
-      "projectPath": "D:\\C# .NET\\QuizApp\\quizApp\\quizApp.csproj",
+      "projectPath": "D:\\CSharp_NET\\QuizApp\\quizApp\\quizApp.csproj",
       "packagesPath": "C:\\Users\\Vishesh\\.nuget\\packages\\",
-      "outputPath": "D:\\C# .NET\\QuizApp\\quizApp\\obj\\",
+      "outputPath": "D:\\CSharp_NET\\QuizApp\\quizApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Vishesh\\AppData\\Roaming\\NuGet\\NuGet.Config"
