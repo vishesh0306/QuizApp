@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
+using quizApp.Models.Entities;
 
-namespace quizApp.Models.Entities
+namespace quizApp.Data
 {
     
     public class QuizDbContext : DbContext

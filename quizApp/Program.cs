@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using quizApp.Models.Entities;
+using quizApp.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -20,6 +20,11 @@ app.MapControllers();
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+else
 {
     app.UseSwagger();
     app.UseSwaggerUI();
